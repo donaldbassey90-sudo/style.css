@@ -188,3 +188,92 @@ footer {
     padding: 9px 14px;
   }
 }
+
+/* DARK AND LIGHT MODE TOGGLE */
+.theme-toggle {
+  background: #2563eb;
+  color: #ffffff;
+  border: none;
+  padding: 10px 16px;
+  border-radius: 25px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: 0.3s ease;
+}
+
+.theme-toggle:hover {
+  background: #1d4ed8;
+  transform: translateY(-2px);
+}
+
+/* LIGHT MODE */
+body.light-mode {
+  background: #f8fafc;
+  color: #172033;
+}
+
+body.light-mode p,
+body.light-mode li {
+  color: #475569;
+}
+
+body.light-mode .project-card,
+body.light-mode .card,
+body.light-mode .book-card {
+  background: #ffffff;
+  color: #172033;
+  border: 1px solid #e2e8f0;
+  box-shadow: 0 5px 18px rgba(15, 23, 42, 0.06);
+}
+
+body.light-mode .project-card h3,
+body.light-mode .card h3,
+body.light-mode .book-card h3 {
+  color: #2563eb;
+}
+
+body.light-mode .case-study-content {
+  background: #ffffff;
+  color: #172033;
+  border-color: #cbd5e1;
+}
+
+body.light-mode .case-study-content p {
+  color: #475569;
+}
+
+body.light-mode .close-modal {
+  color: #172033;
+}
+
+body.light-mode .filter-btn {
+  color: #172033;
+}
+
+body.light-mode .filter-btn.active,
+body.light-mode .filter-btn:hover {
+  color: #ffffff;
+}
+
+body.light-mode footer {
+  color: #475569;
+  border-color: #cbd5e1;
+}
+
+/* MOBILE NAVIGATION */
+@media (max-width: 700px) {
+  header {
+    align-items: flex-start;
+  }
+
+  nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+  }
+
+  .theme-toggle {
+    margin-top: 8px;
+  }
+}
+
