@@ -276,4 +276,48 @@ body.light-mode footer {
     margin-top: 8px;
   }
 }
+/* STRONG LIGHT MODE OVERRIDES */
+body.light-mode {
+  background: #f8fafc !important;
+  color: #172033 !important;
+}
+
+body.light-mode header,
+body.light-mode main,
+body.light-mode section {
+  background-color: #f8fafc !important;
+  color: #172033 !important;
+}
+
+body.light-mode h1,
+body.light-mode h2,
+body.light-mode h3,
+body.light-mode .section-title {
+  color: #172033 !important;
+}
+
+body.light-mode p,
+body.light-mode li,
+body.light-mode span {
+  color: #475569;
+}
+
+body.light-mode .project-card,
+body.light-mode .card,
+body.light-mode .book-card,
+body.light-mode .about {
+  background: #ffffff !important;
+  color: #172033 !important;
+  border-color: #e2e8f0 !important;
+}
+
+body.light-mode .case-study-content {
+  background: #ffffff !important;
+  color: #172033 !important;
+}
+
+body.light-mode footer {
+  background: #f1f5f9 !important;
+  color: #172033 !important;
+}
 
